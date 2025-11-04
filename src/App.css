@@ -1,0 +1,66 @@
+.App {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.todo-id {
+  font-weight: bold;
+  color: #666;
+  min-width: 50px;
+}
+
+.todo-task {
+  flex-grow: 1;
+  text-align: left;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+.todo-status {
+  font-weight: bold;
+  min-width: 100px;
+}
+
+.todo-stats {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.todo-stats h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.todo-stats p {
+  margin: 8px 0;
+  font-size: 16px;
+}
