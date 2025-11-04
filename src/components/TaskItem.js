@@ -1,11 +1,15 @@
 const TaskItem = ({todo, backgroundColor ,fontWeight }) =>{
+    const handleItemClick = (id) =>{
+        console.log("item clicked == "+ id)
+    }
     return(
         <div >
-            <div style={{
+            <div onClick={() => handleItemClick(todo.id)} 
+                style={{
                     backgroundColor : backgroundColor,
                     fontWeight : fontWeight
                 }}
-                key={todo.id} className={`todo-item ${todo.isCompleted ? 'completed' : ''}`}>
+                className={`todo-item ${todo.isCompleted ? 'completed' : ''}`}>
                 <span >#{todo.id}</span>
                 <span >{todo.task}</span>  
                 <span >
